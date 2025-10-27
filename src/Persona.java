@@ -3,9 +3,9 @@ public class Persona {
     private String nombre;
     private int edad;
     private String dni;
-    private char sexo;
+    private String sexo;
 
-    public Persona(String nombre, int edad, String dni, char sexo) {
+    public Persona(String nombre, int edad, String dni, String sexo) {
         this.nombre = nombre;
         this.edad = edad;
         this.dni = dni;
@@ -39,21 +39,20 @@ public class Persona {
         this.dni = dni;
     }
 
-    public char getSexo() {
+    public String getSexo() {
         return sexo;
     }
 
-    public void setSexo(char sexo) {
+    public void setSexo(String sexo) {
         this.sexo = sexo;
     }
 
     @Override
     public String toString() {
-        return "Persona{" +
-                "nombre='" + nombre + '\'' +
-                ", edad=" + edad +
-                ", dni='" + dni + '\'' +
-                ", sexo=" + sexo +
-                '}';
+        return  "\n" +
+                "nombre: " + nombre + "\n" +
+                "edad: " + edad + "\n" +
+                "dni: " + dni + "\n" +
+                "sexo: " + sexo;
     }
 }

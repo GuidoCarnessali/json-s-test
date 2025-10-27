@@ -1,0 +1,66 @@
+{
+    "codigoCurso": 24,
+    "nombreCurso": "Promo",
+    "personas": [
+        {
+            "Nombre": "Agustin Diaz",
+            "Edad": 18,
+            "Dni": "47641915",
+            "Sexo": "Masculino"
+        },
+        {
+            "Nombre": "Camila López",
+            "Edad": 22,
+            "Dni": "45938210",
+            "Sexo": "Femenino"
+        },
+        {
+            "Nombre": "Martín González",
+            "Edad": 30,
+            "Dni": "42876123",
+            "Sexo": "Masculino"
+        },
+        {
+            "Nombre": "Lucía Fernández",
+            "Edad": 25,
+            "Dni": "45129834",
+            "Sexo": "Femenino"
+        },
+        {
+            "Nombre": "Joaquín Romero",
+            "Edad": 27,
+            "Dni": "43751289",
+            "Sexo": "Masculino"
+        },
+        {
+            "Nombre": "Valentina Pérez",
+            "Edad": 19,
+            "Dni": "47823456",
+            "Sexo": "Femenino"
+        },
+        {
+            "Nombre": "Santiago Torres",
+            "Edad": 33,
+            "Dni": "41238975",
+            "Sexo": "Masculino"
+        },
+        {
+            "Nombre": "Florencia Cabrera",
+            "Edad": 21,
+            "Dni": "46781234",
+            "Sexo": "Femenino"
+        },
+        {
+            "Nombre": "Emiliano Castro",
+            "Edad": 29,
+            "Dni": "43456781",
+            "Sexo": "Masculino"
+        },
+        {
+            "Nombre": "Micaela Ruiz",
+            "Edad": 24,
+            "Dni": "45321987",
+            "Sexo": "Femenino"
+        }
+    ]
+}
